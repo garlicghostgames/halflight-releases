@@ -7,6 +7,6 @@ Download the standalone **Halflight Launcher.exe** once, open it, then choose a 
 - **Offline:** single-player Windows game, no online account or connection needed to play.
 - **Online (EOS):** player-hosted expeditions for 1–6 players. Guest access requires no Epic account or passphrase. Internet is required for online lobbies. This is a playtest; remote performance and larger parties continue to be tested.
 
-The [browser game](https://garlicghostgames.github.io/halflight/) remains available without installing the launcher.
+Try the [solo Hollowwood browser demo](https://garlicghostgames.github.io/halflight-demo/) without installing the launcher.
 
 This is a downloads-only repository. It does not contain the Unreal source project or private test credentials.
