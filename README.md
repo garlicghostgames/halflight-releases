@@ -1,2 +1,12 @@
-# halflight-releases
-Download-only Windows releases for Halflight and its game launcher. No Unreal source.
+# Halflight — Windows downloads
+
+**[Download the Halflight Launcher](https://github.com/garlicghostgames/halflight-releases/releases/latest/download/Halflight-Launcher.zip)**
+
+Extract the small launcher once, open **Halflight Launcher.exe**, then choose a game edition and select Install / Update or Play. After that, the launcher manages verified downloads and game updates. Saves stay on your computer.
+
+- **Offline:** single-player Windows game, no online account or connection needed to play.
+- **Online (EOS):** player-hosted expeditions for 1–6 players. Guest access requires no Epic account or passphrase. Internet is required for online lobbies. This is a playtest; remote performance and larger parties continue to be tested.
+
+The [browser game](https://garlicghostgames.github.io/halflight/) remains available without installing the launcher.
+
+This is a downloads-only repository. It does not contain the Unreal source project or private test credentials.
